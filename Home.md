@@ -10,3 +10,6 @@ This functions creates a new wallet for the user and initially assigns 1 "gift" 
 
 ### exchangeCoins(fromUserId, toUserId, amount)
 This function sends amount of coins from user A to user B.
+
+### showBalance(userId)
+Shows how many hours a user has on their account
